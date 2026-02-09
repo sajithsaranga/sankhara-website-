@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankhara Astrology Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'mystic-gold': '#D4AF37',
+                        'deep-space': '#0a0a12',
+                        'nebula-purple': '#1a1a2e',
+                        'starlight': '#e0e0e0'
+                    },
+                    fontFamily: {
+                        'serif': ['Cinzel', 'serif'],
+                        'sans': ['Lato', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "url('images/hero-bg.webp')",
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-deep-space text-starlight font-sans antialiased selection:bg-mystic-gold selection:text-deep-space">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-deep-space/80 backdrop-blur-md border-b border-white/10 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="font-serif text-3xl text-mystic-gold font-bold tracking-wider hover:text-white transition-colors">SANKHARA</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-mystic-gold hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-all">Home</a>
+                        <a href="services.html" class="text-gray-300 hover:text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">Services</a>
+                        <a href="about.html" class="text-gray-300 hover:text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">About</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="bg-gray-900 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:hidden hidden bg-deep-space/95 backdrop-blur-xl border-b border-white/10" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="text-mystic-gold block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="services.html" class="text-gray-300 hover:text-mystic-gold block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="about.html" class="text-gray-300 hover:text-mystic-gold block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="contact.html" class="text-gray-300 hover:text-mystic-gold block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="images/hero-bg.webp" alt="Mystical Sky" class="w-full h-full object-cover opacity-60 scale-105 animate-pulse-slow">
+            <div class="absolute inset-0 bg-gradient-to-b from-deep-space/30 via-deep-space/60 to-deep-space"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+            <p class="text-mystic-gold font-serif tracking-[0.2em] uppercase text-sm md:text-base mb-4 animate-fade-in-up">Unlock Your Destiny</p>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6 leading-tight animate-fade-in-up delay-100 drop-shadow-2xl">
+                Sankhara <br> <span class="text-mystic-gold">Astrology</span>
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-up delay-200">
+                Discover the path the stars have laid out for you. Ancient wisdom meets modern clarity to guide your journey through life's mysteries.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up delay-300">
+                <a href="contact.html" class="px-8 py-3 bg-mystic-gold text-deep-space font-bold rounded-full hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(212,175,55,0.3)]">
+                    Get Your Reading
+                </a>
+                <a href="services.html" class="px-8 py-3 border border-white/30 text-white rounded-full hover:bg-white/10 transition-all backdrop-blur-sm">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-mystic-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 bg-nebula-purple relative overflow-hidden">
+        <!-- Decorational elements -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-mystic-gold/5 rounded-full filter blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-purple-900/10 rounded-full filter blur-3xl translate-x-1/3 translate-y-1/3"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif text-white mb-4">Why Choose Sankhara?</h2>
+                <div class="w-24 h-1 bg-mystic-gold mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="group p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-mystic-gold/50 transition-all hover:bg-white/10 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-mystic-gold to-yellow-600 rounded-full flex items-center justify-center mb-6 shadow-lg group-hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all">
+                        <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif text-white mb-3">Vedic Precision</h3>
+                    <p class="text-gray-400">Ancient Vedic calculations tailored to your exact birth time and location for unmatched accuracy.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="group p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-mystic-gold/50 transition-all hover:bg-white/10 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-mystic-gold to-yellow-600 rounded-full flex items-center justify-center mb-6 shadow-lg group-hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all">
+                        <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif text-white mb-3">Timely Guidance</h3>
+                    <p class="text-gray-400">Get insights when you need them most. Our predictions help you prepare for what lies ahead.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="group p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-mystic-gold/50 transition-all hover:bg-white/10 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-mystic-gold to-yellow-600 rounded-full flex items-center justify-center mb-6 shadow-lg group-hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all">
+                        <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif text-white mb-3">Holistic Solutions</h3>
+                    <p class="text-gray-400">Beyond predictions, we offer remedies and guidance to harmonize your life with the cosmos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="py-24 relative bg-fixed bg-cover bg-center" style="background-image: url('images/stars-bg.webp');">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-4">
+            <svg class="w-12 h-12 text-mystic-gold mx-auto mb-6 opacity-80" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 13.1216 16 12.017 16H9.017C7.91243 16 7.017 16.8954 7.017 18V21H2.017V8.81682C2.017 8.36148 2.16432 7.91976 2.43576 7.56156L8.43576 8.56156C8.80415 8.92995 9.30906 9.13828 9.83359 9.13828C10.3581 9.13828 10.863 8.92995 11.2314 8.56156L17.2314 7.56156C17.5028 7.91976 17.6502 8.36148 17.6502 8.81682V21H12.6502"></path><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+            <blockquote class="text-2xl md:text-3xl font-serif italic text-starlight leading-relaxed">
+                "Astrology is a language. If you understand this language, the sky speaks to you."
+            </blockquote>
+            <cite class="block mt-6 text-mystic-gold font-bold not-italic tracking-wider">- Dane Rudhyar</cite>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/90 text-gray-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <h3 class="font-serif text-2xl text-mystic-gold font-bold mb-4">SANKHARA</h3>
+                <p class="max-w-xs text-sm leading-relaxed">
+                    Illuminating your path through the stars. Professional astrology services for clarity, purpose, and peace of mind.
+                </p>
+                <div class="flex space-x-4 mt-6">
+                    <!-- Social icons placeholders -->
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors"><span class="sr-only">Facebook</span>FB</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors"><span class="sr-only">Instagram</span>IG</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors"><span class="sr-only">Twitter</span>TW</a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest text-sm">Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-mystic-gold transition-colors">Home</a></li>
+                    <li><a href="services.html" class="hover:text-mystic-gold transition-colors">Services</a></li>
+                    <li><a href="about.html" class="hover:text-mystic-gold transition-colors">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-mystic-gold transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest text-sm">Contact</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>Phone: +94 77 123 4567</li>
+                    <li>Email: contact@sankhara.lk</li>
+                    <li>Colombo, Sri Lanka</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-white/5 text-center text-xs text-gray-600">
+            <p>&copy; 2026 Sankhara Astrology. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

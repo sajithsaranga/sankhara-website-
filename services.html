@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankhara - Our Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'mystic-gold': '#D4AF37',
+                        'deep-space': '#0a0a12',
+                        'nebula-purple': '#1a1a2e',
+                        'starlight': '#e0e0e0'
+                    },
+                    fontFamily: {
+                        'serif': ['Cinzel', 'serif'],
+                        'sans': ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-deep-space text-starlight font-sans antialiased">
+
+    <!-- Navigation (Same as Home) -->
+    <nav class="fixed w-full z-50 bg-deep-space/90 backdrop-blur-md border-b border-white/10" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html"
+                        class="font-serif text-3xl text-mystic-gold font-bold tracking-wider">SANKHARA</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">Home</a>
+                        <a href="services.html"
+                            class="text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">Services</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">About</a>
+                        <a href="contact.html"
+                            class="text-gray-300 hover:text-mystic-gold px-3 py-2 rounded-md text-sm font-medium transition-all">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="bg-gray-900 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden hidden bg-deep-space/95 backdrop-blur-xl border-b border-white/10" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-mystic-gold">Home</a>
+                <a href="services.html" class="block px-3 py-2 text-base font-medium text-mystic-gold">Services</a>
+                <a href="about.html"
+                    class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-mystic-gold">About</a>
+                <a href="contact.html"
+                    class="block px-3 py-2 text-base font-medium text-gray-300 hover:text-mystic-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-32 pb-16 px-4 bg-nebula-purple border-b border-white/5">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-serif text-white mb-6">Our Services</h1>
+            <p class="text-lg text-gray-400 max-w-2xl mx-auto">Comprehensive astrological guidance tailored to your
+                unique cosmic blueprint.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Service Card 1 -->
+            <div
+                class="group bg-white/5 border border-white/10 rounded-xl overflow-hidden hover:border-mystic-gold/50 transition-all hover:bg-white/10">
+                <div class="h-48 bg-black/50 overflow-hidden relative">
+                    <!-- Placeholder for Image -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1532968961962-8a0cb3a2d4f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Horoscope"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-serif text-mystic-gold mb-3">Full Horoscope Reading</h3>
+                    <p class="text-gray-400 mb-4 text-sm leading-relaxed">A complete analysis of your birth chart,
+                        covering career, relationships, health, and future prospects.</p>
+                    <a href="contact.html"
+                        class="text-white text-sm font-bold uppercase tracking-wider hover:text-mystic-gold transition-colors">Book
+                        Now &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div
+                class="group bg-white/5 border border-white/10 rounded-xl overflow-hidden hover:border-mystic-gold/50 transition-all hover:bg-white/10">
+                <div class="h-48 bg-black/50 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1515266591878-5a140887de7e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Match Making"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-serif text-mystic-gold mb-3">Marriage Compatibility</h3>
+                    <p class="text-gray-400 mb-4 text-sm leading-relaxed">Porondam Deep Analysis. Ensure cosmic harmony
+                        with your partner before taking the next step.</p>
+                    <a href="contact.html"
+                        class="text-white text-sm font-bold uppercase tracking-wider hover:text-mystic-gold transition-colors">Book
+                        Now &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div
+                class="group bg-white/5 border border-white/10 rounded-xl overflow-hidden hover:border-mystic-gold/50 transition-all hover:bg-white/10">
+                <div class="h-48 bg-black/50 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1600609842388-3c971ebc636f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Career"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-serif text-mystic-gold mb-3">Career Guidance</h3>
+                    <p class="text-gray-400 mb-4 text-sm leading-relaxed">Find your true calling. Identify favorable
+                        periods for job changes, promotions, and business ventures.</p>
+                    <a href="contact.html"
+                        class="text-white text-sm font-bold uppercase tracking-wider hover:text-mystic-gold transition-colors">Book
+                        Now &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Service Card 4 -->
+            <div
+                class="group bg-white/5 border border-white/10 rounded-xl overflow-hidden hover:border-mystic-gold/50 transition-all hover:bg-white/10">
+                <div class="h-48 bg-black/50 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1614726365287-25e1df4e43f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Gemstones"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-serif text-mystic-gold mb-3">Lucky Gemstones</h3>
+                    <p class="text-gray-400 mb-4 text-sm leading-relaxed">Discover which gemstones can amplify your
+                        strengths and mitigate planetary afflictions.</p>
+                    <a href="contact.html"
+                        class="text-white text-sm font-bold uppercase tracking-wider hover:text-mystic-gold transition-colors">Book
+                        Now &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Service Card 5 -->
+            <div
+                class="group bg-white/5 border border-white/10 rounded-xl overflow-hidden hover:border-mystic-gold/50 transition-all hover:bg-white/10">
+                <div class="h-48 bg-black/50 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1543615216-92f7685a9757?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Naming"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-serif text-mystic-gold mb-3">Baby Naming</h3>
+                    <p class="text-gray-400 mb-4 text-sm leading-relaxed">Choose a powerful name for your child based on
+                        their birth star (Nakshatra) for a prosperous future.</p>
+                    <a href="contact.html"
+                        class="text-white text-sm font-bold uppercase tracking-wider hover:text-mystic-gold transition-colors">Book
+                        Now &rarr;</a>
+                </div>
+            </div>
+
+            <!-- Service Card 6 -->
+            <div
+                class="group bg-white/5 border border-white/10 rounded-xl overflow-hidden hover:border-mystic-gold/50 transition-all hover:bg-white/10">
+                <div class="h-48 bg-black/50 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Auspicous Times"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-serif text-mystic-gold mb-3">Auspicous Times</h3>
+                    <p class="text-gray-400 mb-4 text-sm leading-relaxed">Select the perfect "Nakatha" for weddings,
+                        housewarmings, and business openings.</p>
+                    <a href="contact.html"
+                        class="text-white text-sm font-bold uppercase tracking-wider hover:text-mystic-gold transition-colors">Book
+                        Now &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer (Same as Home) -->
+    <footer class="bg-black/90 text-gray-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <h3 class="font-serif text-2xl text-mystic-gold font-bold mb-4">SANKHARA</h3>
+                <p class="max-w-xs text-sm leading-relaxed">
+                    Illuminating your path through the stars. Professional astrology services for clarity, purpose, and
+                    peace of mind.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest text-sm">Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-mystic-gold transition-colors">Home</a></li>
+                    <li><a href="services.html" class="hover:text-mystic-gold transition-colors">Services</a></li>
+                    <li><a href="about.html" class="hover:text-mystic-gold transition-colors">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-mystic-gold transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest text-sm">Contact</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>Phone: +94 77 123 4567</li>
+                    <li>Email: contact@sankhara.lk</li>
+                    <li>Colombo, Sri Lanka</li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-white/5 text-center text-xs text-gray-600">
+            <p>&copy; 2026 Sankhara Astrology. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
